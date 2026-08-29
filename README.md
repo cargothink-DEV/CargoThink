@@ -1,2 +1,2 @@
 # CargoThink
-cargothink-freight-management-system
+cargothink-logistics-platform-2026
